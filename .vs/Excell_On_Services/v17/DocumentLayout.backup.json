@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D5A2147-5B13-4C05-8B83-5D9DD78E95F0}|Excell_On_Services\\Excell_On_Services.csproj|c:\\users\\(abdullah)\\source\\repos\\excell_on_services\\excell_on_services\\employeesmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3D5A2147-5B13-4C05-8B83-5D9DD78E95F0}|Excell_On_Services\\Excell_On_Services.csproj|solutionrelative:excell_on_services\\employeesmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D5A2147-5B13-4C05-8B83-5D9DD78E95F0}|Excell_On_Services\\Excell_On_Services.csproj|c:\\users\\(abdullah)\\source\\repos\\excell_on_services\\excell_on_services\\employeesmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D5A2147-5B13-4C05-8B83-5D9DD78E95F0}|Excell_On_Services\\Excell_On_Services.csproj|solutionrelative:excell_on_services\\employeesmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D5A2147-5B13-4C05-8B83-5D9DD78E95F0}|Excell_On_Services\\Excell_On_Services.csproj|c:\\users\\(abdullah)\\source\\repos\\excell_on_services\\excell_on_services\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D5A2147-5B13-4C05-8B83-5D9DD78E95F0}|Excell_On_Services\\Excell_On_Services.csproj|solutionrelative:excell_on_services\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeesManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\Excell_On_Services\\EmployeesManagement.aspx.cs",
+              "RelativeDocumentMoniker": "Excell_On_Services\\EmployeesManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\Excell_On_Services\\EmployeesManagement.aspx.cs",
+              "RelativeToolTip": "Excell_On_Services\\EmployeesManagement.aspx.cs",
+              "ViewState": "AgIAABQAAAAANDMzMzPzv3sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T18:11:39.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\Excell_On_Services\\EmployeesManagement.aspx",
+              "RelativeDocumentMoniker": "Excell_On_Services\\EmployeesManagement.aspx",
+              "ToolTip": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\Excell_On_Services\\EmployeesManagement.aspx",
+              "RelativeToolTip": "Excell_On_Services\\EmployeesManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-03T18:02:41.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\Excell_On_Services\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Excell_On_Services\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\(ABDULLAH)\\source\\repos\\Excell_On_Services\\Excell_On_Services\\Dashboard.aspx.cs",
+              "RelativeToolTip": "Excell_On_Services\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T18:03:45.761Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
